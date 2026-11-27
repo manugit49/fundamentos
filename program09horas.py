@@ -8,8 +8,9 @@ horasextra = 0
 importeextra = 0
 if(horas > 36):
     horasextra = horas - 36
-    importeextra = horasextra * 12
-importetotal = (36 * precio) + (horasextra * importeextra)
+    
+importeextra = horasextra * 12
+importetotal = (36 * precio) + importeextra
 print(importetotal)
 print(f"Horas totales trabajadas: {horas}")
 print(f"Importe: {importetotal}")
