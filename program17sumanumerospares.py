@@ -1,34 +1,32 @@
-
+#Programa que mete unos numeros por teclado hace la suma de los numeros, la media,
+#el numero de numeros pares, el de impares, y la suma de ambos tipos de numeros(pares e impares)
+texto_numero = input("Introduzca un numero: ")
 suma = 0
 media = 0
 pares = 0
 impares = 0
 suma_pares = 0
 suma_impares = 0
-texto = input("Introduce numeros: ")
-
-
-if (texto.isdigit()):
-    longitud = len(texto)
-    for i in range(longitud):
-        numero = int(texto[i])
-        suma += numero
-        if (numero % 2 == 0):
-            suma_pares += numero
-            pares += 1
-        else:
-            suma_impares += numero
-            impares += 1
-else:
-    while(texto.isalnum):
-        print("Debes introducir solo numeros")
-        texto = input("Introduce numeros: ")    
+while (not texto_numero.isdigit()):
+    print("Error, no es un número. Has de volver de introducir un número. Gracias, majo!!")
+    texto_numero = input("Introduzca un numero: ")
+longitud = len(texto_numero)
+for i in range(longitud):
+    letra = texto_numero[i]
+    numero = int(letra)
+    suma += numero
+    if(numero % 2 == 0):
+        pares += 1
+        suma_pares += numero
+    else:
+        impares += 1
+        suma_impares += numero
 media = suma / longitud
-print(f"Cantidad de numeros: {longitud}")
-print(f"La suma total de los numeros es {suma}")
-print(f"La media de los numeros es {media:.2f}")
-print(f"La cantidad de numeros pares es {pares}")
-print(f"La cantidad de numeros impares es {impares}")
-print(f"La suma de numeros pares es {suma_pares}")
-print(f"La suma de numeros impares es {suma_impares}")
-print("Fin del programa")
+print(f"La cantidad de digitos de numero introducido es {longitud}")
+print(f"la suma de los numeros introducidos es {suma}")
+#Calculo de la media, reduciendo a dos decimales
+print(f"la media de los numeros introducidos es {media:.2f}".rstrip('0').rstrip('.'))
+print(f"la cantidad de los numeros pares es {pares}")
+print(f"la cantidad de los numeros impares es {impares}")
+print(f"la suma de los numeros pares es {suma_pares}")
+print(f"la suma de los numeros impares es {suma_impares}")
