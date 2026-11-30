@@ -18,16 +18,29 @@ def multiplicar(numero1, numero2):
     multiplicacion = numero1 * numero2
     return multiplicacion
 
+def mostrarMenu():
+    print("1.- Sumar")
+    print("2.- Restar")
+    print("3.- Multiplicar")
+    print("Seleccione una opcion")
+
+#Ejecucion del programa principal
 #Petición de dos números al usuario
+
+print("Programa calculadora")
 num1 = int(input("Dame número 1: "))
 num2 = int(input("Dame número 2: "))
+mostrarMenu()
+opcion = int(input())
+resultado = 0
 
-resultado = sumar(num1, num2)
-print(f"El resultado de {num1} + {num2} es {resultado}")
-resultado = restar(num1, num2)
-print(f"El resultado de {num1} - {num2} es {resultado}")
-resultado = multiplicar(num1, num2)
-print(f"El resultado de {num1} X {num2} es {resultado}")
+if (opcion == 1):
+    resultado = sumar(num1, num2)
+elif (opcion == 2):
+    resultado = restar(num1, num2)
+elif (opcion == 3):
+    resultado = multiplicar(num1, num2)
+print(f"El resultado es: {resultado}")
 print("Fin del programa")
 
 
