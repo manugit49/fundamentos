@@ -15,4 +15,3 @@ print(f"Horas totales trabajadas: {horas}")
 print(f"Importe: {importe_total}")
 print(f"Horas extra: {horas_extra}")
 print(f"importe extra: {importe_extra}")
-
